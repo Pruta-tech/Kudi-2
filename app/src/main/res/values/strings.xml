@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Kudi</string>
+    <string name="start_url">file:///android_asset/index.html</string>
+</resources>
